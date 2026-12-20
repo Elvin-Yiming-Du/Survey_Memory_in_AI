@@ -445,6 +445,9 @@ This repository introduce a comprehensive paper list, datasets, methods and tool
 
 #### 2.4 Multi-source Memory
 
+##### 2026
+- [**EviLoom: Query-Time Evidence Weaving from Multimodal Memory**](https://arxiv.org/abs/2612.26268) _Dannong Xu, Xinjiang Wang, Jinglu Wang, Zongyu Guo, Yan Lu._ Arxiv 2026.
+
 ##### 2025
 - [**Context as memory: Scene-consistent interactive long video generation with memory retrieval**](https://arxiv.org/abs/2506.03141) _Jiwen Yu, Jianhong Bai, Yiran Qin, Quande Liu, Xintao Wang, Pengfei Wan, Di Zhang, Xihui Liu._ Arxiv 2025.
 - [**Mirix: Multi-agent memory system for llm-based agents**](https://arxiv.org/abs/2507.07957) _Yu Wang, Xi Chen._ Arxiv 2025.
