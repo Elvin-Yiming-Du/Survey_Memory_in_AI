@@ -282,6 +282,9 @@ This repository introduce a comprehensive paper list, datasets, methods and tool
 
 #### 2.2 Long Context Memory
 
+##### 2026
+- [**StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache**](https://arxiv.org/abs/2612.35527) _Bin Xiao, Yuanhao Guo, Li Yuan, Yonghong Tian, Weihao Yu._ Arxiv 2026.
+
 ##### 2025
 - [**Titans: Learning to Memorize at Test Time**](https://arxiv.org/abs/2501.00663) _Ali Behrouz, Peilin Zhong, Vahab Mirrokni._ Arxiv 2025.
 - [**RocketKV: Accelerating Long-Context LLM Inference via Two-Stage KV Cache Compression**](https://openreview.net/forum?id=RyOpooIxDF) _Payman Behnam, Yaosheng Fu, Ritchie Zhao, Po-An Tsai, Zhiding Yu, Alexey Tumanov._ ICML 2025.
