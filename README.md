@@ -687,6 +687,7 @@ This repository introduce a comprehensive paper list, datasets, methods and tool
 | [**O-Mem**](https://github.com/OPPO-PersonalAI/O-Mem) | An omni-memory system enabling agents to self-evolve and maintain long-horizon consistency through recursive memory consolidation | Long-term interaction logs / Evolved memory state | Creating self-evolving personal AI assistants that adapt to user growth over time | Open |
 | [**MemOS**](https://arxiv.org/abs/2505.22101) | An operating system-like architecture that manages memory hierarchy (working/short/long-term) to optimize Memory-Augmented Generation | Agent queries, Complex contexts / Hierarchical memory blocks | Managing complex memory resources for agents handling multi-step reasoning tasks | Open |
 | [**ClickHouse Loom**](https://github.com/ClickHouse/loom) | Self-hosted shared long-term memory service for AI agents, accessed through MCP, HTTP, and Python/TypeScript SDKs | Memory writes and queries / Stored memories and search results | Sharing project decisions and findings across agent sessions with namespace-scoped access | Open |
+| [**Mirabase**](https://github.com/mirabase/mirabase) | A context system that extracts long-term memories from versioned files and conversations, cites the source version and sentence of each, and updates them when the source file changes | Files, conversations, task queries / Cited memories and context packs within a token budget | Sharing files and memories among several agents, each with its own permissions | Open |
 
 ### Product Level
 
